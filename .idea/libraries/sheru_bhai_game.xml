@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="sheru-bhai-game">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/sheru-bhai-game.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

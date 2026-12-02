@@ -1,0 +1,6 @@
+{
+  "name": "SHERU BHAI GAME",
+  "description": "Open-world 3D luxury action simulator starring Sheru Bhai in a surreal money-made island with realistic supercars, a trillion-dollar vault, bodyguards, and a flyable private jet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
